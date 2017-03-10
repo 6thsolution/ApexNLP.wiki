@@ -1,4 +1,4 @@
-# Multiple Languages Support
+
 
 <div align="center">
 <img  src="https://raw.githubusercontent.com/6thsolution/ApexNLP/master/pipeline-arch.png" width="500" height="708" />
